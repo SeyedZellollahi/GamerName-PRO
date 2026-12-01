@@ -1,0 +1,46 @@
+{
+  "name": "gamername-pro",
+  "version": "0.1.0",
+  "description": "A blazing-fast, bilingual, Unicode-powered gamer name generator with Liquid Glass UI",
+  "keywords": [
+    "gamer",
+    "unicode",
+    "name-generator",
+    "stylized-text",
+    "fancy-text",
+    "glassmorphism",
+    "liquid-glass",
+    "bilingual",
+    "persian",
+    "farsi",
+    "vanilla-js",
+    "no-build"
+  ],
+  "homepage": "https://seyedzellollahi.github.io/gamername-pro/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SeyedZellollahi/gamername-pro.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SeyedZellollahi/gamername-pro/issues"
+  },
+  "author": {
+    "name": "Seyed Zellollahi",
+    "url": "https://github.com/SeyedZellollahi"
+  },
+  "license": "MIT",
+  "private": false,
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "serve": "npx serve ."
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "browserslist": [
+    "defaults",
+    "not IE 11",
+    "maintained node versions"
+  ]
+}

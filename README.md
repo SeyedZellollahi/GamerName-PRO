@@ -451,13 +451,17 @@ python -m http.server 8000
 
 ## 💖 سازنده
 
-**سید زل‌اللهی** — [@SeyedZellollahi](https://github.com/SeyedZellollahi)
+**سید ظل اللهی** — [@SeyedZellollahi](https://github.com/SeyedZellollahi)
 
 ساخته شده با ❤️ و مقدار زیادی یونیکد
 
 ---
 
 <div align="center">
+
+---
+
+# Thanks for Donating US💕🔱
 
 ### اگر این پروژه کمکت کرد، یک ⭐ بده
 

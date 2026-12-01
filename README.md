@@ -14,6 +14,7 @@
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&labelColor=0a0a14)]()
 
 ### A **blazing-fast**, **bilingual**, **Unicode-powered** gamer name generator with Liquid Glass UI
+## PWA (Web Appliction) : https://seyedzellollahi.github.io/GamerName-PRO/
 
 [**🚀 Live Demo**]([https://SeyedZellollahi.github.io/GamerName-PRO/](https://SeyedZellollahi.github.io/GamerName-PRO/)) · [**📸 Screenshots**](#-preview) · [**🐛 Report Bug**](../../issues/new?template=bug_report.yml) · [**✨ Request Feature**](../../issues/new?template=feature_request.yml)
 

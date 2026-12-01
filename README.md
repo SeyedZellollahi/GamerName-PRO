@@ -15,7 +15,7 @@
 
 ### A **blazing-fast**, **bilingual**, **Unicode-powered** gamer name generator with Liquid Glass UI
 
-[**🚀 Live Demo**](https://seyedzellollahi.github.io/gamername-pro/) · [**📸 Screenshots**](#-preview) · [**🐛 Report Bug**](../../issues/new?template=bug_report.yml) · [**✨ Request Feature**](../../issues/new?template=feature_request.yml)
+[**🚀 Live Demo**]([https://seyedzellollahi.github.io/GamerName-PRO/](https://seyedzellollahi.github.io/GamerName-PRO/)) · [**📸 Screenshots**](#-preview) · [**🐛 Report Bug**](../../issues/new?template=bug_report.yml) · [**✨ Request Feature**](../../issues/new?template=feature_request.yml)
 
 <br/>
 

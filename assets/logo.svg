@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-label="GamerName Pro logo">
+  <defs>
+    <linearGradient id="main" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7"/><stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4"/><stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <path d="M60 6 L106 33 L106 87 L60 114 L14 87 L14 33 Z" stroke="url(#accent)" stroke-width="1.8" fill="none" opacity="0.6"/>
+  <path d="M60 14 L99 36.5 L99 83.5 L60 106 L21 83.5 L21 36.5 Z" stroke="url(#main)" stroke-width="0.8" fill="none" opacity="0.35"/>
+  <g filter="url(#glow)">
+    <path d="M82 34 L42 34 L42 52 L78 52 L78 72 L38 72" stroke="url(#main)" stroke-width="11" stroke-linejoin="miter" stroke-linecap="square" fill="none"/>
+  </g>
+  <path d="M82 34 L42 34 L42 52 L78 52 L78 72 L38 72" stroke="url(#accent)" stroke-width="1.6" stroke-linejoin="miter" stroke-linecap="square" fill="none" opacity="0.6"/>
+  <circle cx="86" cy="28" r="2.8" fill="url(#accent)"/>
+  <circle cx="34" cy="78" r="2.8" fill="url(#main)"/>
+</svg>

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sitemap (add yours if custom domain)
+# Sitemap: https://seyedzellollahi.github.io/gamername-pro/sitemap.xml

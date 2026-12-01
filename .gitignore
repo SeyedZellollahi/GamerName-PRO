@@ -1,0 +1,65 @@
+# ─── OS ──────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ─── Editors ─────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.sublime-project
+
+# ─── Node (if you ever add a build) ──────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.npm/
+.yarn/
+.pnp.*
+
+# ─── Build output ────────────────────────
+dist/
+build/
+out/
+*.min.js
+*.min.css
+
+# ─── Env & secrets ───────────────────────
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# ─── Logs & temp ─────────────────────────
+logs/
+*.log
+*.tmp
+*.temp
+.cache/
+.tmp/
+
+# ─── Coverage & test ─────────────────────
+coverage/
+.nyc_output/
+
+# ─── Package locks (add if you decide to)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# ─── Project-specific ────────────────────
+*.local
+*.bak
+backup/
+screenshots/private/
